@@ -5,6 +5,45 @@
   "note": "Stories are narrative editions of completed game turns, not executable save files. The canonical game state remains in data/taluma.json.",
   "stories": [
     {
+      "id": "y18-d194",
+      "title": "What the Tide Brings Back",
+      "year": 18,
+      "display_year": "3983 BCE",
+      "season": "Midwinter",
+      "day": 194,
+      "days_advanced": 73,
+      "deck": "A marriage changes the rhythms of a household, young learners challenge the market records, and a cautiously invited voyage finds more questions than answers.",
+      "sections": [
+        {
+          "heading": "I. The space after the wedding",
+          "paragraphs": [
+            "By the time the winter rains reached Taluma, the new hearth shared by Mavi and Jalem had begun to feel ordinary. Their wedding songs had faded. Now there were reed scraps on the floor, work to finish and an argument over which relative had promised to repair the cooking screen. Mavi kept her apprenticeship. Jalem still helped mend the boat gear. They did not have a child, and the council did not count marriage as one.",
+            "Seli watched another evening gathering in the Hall of Many Hands. Families had offered introductions to interested adults, but several guests came simply to talk, trade and see old friends. A visiting Shellbend basket maker asked about the families who lived at Taluma. Nes, now comfortable in an independent hearth, offered to show the public workshops. Neither made a promise about courting, marrying or moving. The visitor left on the boat that had brought them.",
+            "A younger apprentice asked Seli whether the village was disappointed that only one wedding had resulted from the gatherings. She set the question before the seven councillors at their next public hearing. 'We should make it easier for people to meet,' she said, 'not harder for them to say no.' The council kept optional adult gatherings and family introductions but assigned no quotas, and it left the existing twenty-nine other household hearths free to organize themselves. Taluma remained thirty hearths, 112 residents, seventeen unpartnered adults and eight grown founding children still sharing family homes.",
+            "For the first time the apprentice group also chose two learners to conduct a public readback of small trade and care accounts with Maro observing. They did not become councillors. They learned how to notice an error in front of people whose work it described."
+          ]
+        },
+        {
+          "heading": "II. The weight on the other side of the tally",
+          "paragraphs": [
+            "The first market load of the season looked neat enough to make Aret suspicious. A seller had stacked the best dried fish on the outside of a reed packet. A visiting Reedmouth buyer selected a middle piece and found damp flesh beneath the cured surface. The entire questioned lot was removed, counted among three settlement-days of rejected or spoiled stores, and never quietly returned to a later offering.",
+            "Dava gave the new apprentice auditors three tallies. One recorded thirteen settlement-days of inspected food sent out over separately accepted meetings with Reedmouth and Shellbend households. Another recorded six days of different food received, plus one prepared pole and three reed bundles. The third, the one traders were least eager to read, recorded the fuel, boat wear, hospitality and the hours of workers who might otherwise have been fishing or repairing roofs.",
+            "'If we put those hours behind the basket,' a learner asked, 'do they stop being part of its price?' Nemi smiled at the question. The regional trade was returning useful skills and materials, but not a positive food balance. Aret's newest paired storage checks found eighteen of twenty-two screened-rack lots sound at the inspection date, against sixteen of twenty-two on older covered shelves. The screened racks remained the better candidate for further testing. They were not proof of year-long preservation.",
+            "The council approved another limited pilot without agreeing to standing shipments. The buyers kept their right to reject a packet. The apprentice auditors kept their right to correct the board. Nobody called an invitation a guarantee."
+          ]
+        },
+        {
+          "heading": "III. The water outside the opening",
+          "paragraphs": [
+            "Keshu's message finally named a comparatively calm daylight tide. Independently, a Ternhook household accepted one sheltered stopping visit by Reedwing. Letha checked both facts before the crew prepared provisions. Tidefin remained at home for ordinary work. The voyage would not enter the dangerous notch beyond Northreach, and the crew knew the exact point at which they would turn back.",
+            "At the wider outer shoal, Keshu held the line while Letha kept the hull beyond the breaking water. They made five new soundings from positions whose safe approach they could describe. One patch of bottom was shallower at the falling tide than their earlier observations had suggested. That was useful for avoiding a grounded hull, not evidence of a secret passage. When the cross-current strengthened, Letha turned Reedwing for the permitted stopping place. The crew returned without injury, landing claim or new contact.",
+            "At the Hall, Maro added the five positions to the existing hide atlas and marked them as witnessed offshore water, not visited land. The space behind the rocks remained blank. Ilan had no fresh invitation from Renka this season, so he did not lead a party into Ridge Hearth territory. Kelan and Leni continued safe, low-load training at Taluma using the jointly credited shoulder-release technique, without claiming its dangerous descent had been conquered.",
+            "Later, Mavi and Jalem joined the others at the winter fire. A Reedmouth trader spoke about the fish Taluma had refused to sell. A young auditor pointed out a tally correction. A sailor described water that looked open and was not. No single one of them had changed the world's shape. But each had made Taluma's account of the world a little harder to fool."
+          ]
+        }
+      ]
+    },
+    {
       "id": "y18-d121",
       "title": "A Place at the Fire",
       "year": 18,
