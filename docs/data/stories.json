@@ -5,6 +5,45 @@
   "note": "Stories are narrative editions of completed game turns, not executable save files. The canonical game state remains in data/taluma.json.",
   "stories": [
     {
+      "id": "y19-d29",
+      "title": "The Ledger With an Empty Line",
+      "year": 19,
+      "display_year": "3982 BCE",
+      "season": "Early Autumn",
+      "day": 29,
+      "days_advanced": 65,
+      "deck": "One resident chooses a separate hearth, apprentices challenge the market economics, and a permission-limited northern survey finds a better place to observe, not a passage.",
+      "sections": [
+        {
+          "heading": "I. The cost of coming back",
+          "paragraphs": [
+            "Aret brought the first packet to Dava's table with the buyer's sample still uncut. The buyers from Reedmouth and Shellbend had arrived by separate invitations, and a Windcut visitor wanted to see whether Taluma's replaceable reed sleeve could be mended without opening the whole basket. A third household had declined because its boat needed repairs. Nobody entered that absence as a broken promise.",
+            "They held two optional market windows over the period. The first was postponed when rough water made the coastal approach unsafe. At the second, a Reedmouth buyer chose the packet nearest the bottom of a stack and found an insufficiently dried center. Aret withdrew the lot, and the witnesses marked the rejection before anyone could move it to the other end of the table. Across the window Taluma sent ten settlement-days of inspected food, received thirteen days of other provisions, one prepared pole and two reed bundles. Three settlement-days of damaged or doubtful food were discarded across storage and inspection.",
+            "The first board said the trade brought three more food-days than it sent. The second board showed why that was not the same as earning a profit. Two food-days had paid for hosting the visitors. Four fuel-days went into market preservation and transport fires. Eighteen person-days of preparation, rowing and inspection had already reduced the locally produced food figure, so Dava refused to charge them again. Boat wear and rack repairs had material entries of their own. Taluma could measure a small positive net in food after hospitality, but it could not compare pole, reed, fuel and human labor using a common exchange value. The honest conclusion was still uncertain.",
+            "Iren brought twelve repaired sleeves to the table. Ten held through an ordinary low-load wet-and-dry test; two loosened and were cut apart for study. The incoming materials helped replace damaged stores, while a visiting craftsperson showed an easier way to stitch a sacrificial edge. Aret's latest paired lot inspections found twenty-eight sound batches among thirty-four raised-screen trials, against twenty-four of thirty-four on the older covered shelves. Useful improvements, but not yet evidence that cured fish would survive an entire storm season. Nemi kept the voluntary market window, denied a standing supply quota and asked the young auditors to keep the two boards side by side."
+          ]
+        },
+        {
+          "heading": "II. A room, not a command",
+          "paragraphs": [
+            "Deri had been young when Taluma first counted its hearths. Now a grown basket-and-roof apprentice, Deri still shared a family's sleeping space, one of eight founding-era grown children living at their original family hearths. The new four-place house had stood empty since its roof was finished. Deri asked Seli whether it could become a separate place to work and sleep without severing the old household's care arrangements.",
+            "Seli walked through the house with Deri and two relatives. The roof was sound; the floor needed a reed mat replaced, and the hearth screen needed a small stone footing repaired. Those costs came from ordinary unearmarked stores. The council did not build another house or reduce the protected family-care reserves. Deri took the space by choice and still ate with the extended family on several evenings. One other interested adult looked at the house and decided to wait. The capacity remained 122 for 113 residents, with nine places unoccupied across the village; the number of hearth groups rose from thirty to thirty-one.",
+            "At the Hall, Seli reported that seven grown founding-era children now remained at their family hearths. The count of seventeen unpartnered adults had not changed: Deri's move said nothing about marriage or courtship. Family-hosted evening meals continued, including guests from Reedmouth, but nobody made an engagement, promised a visitor a place or enrolled a guest as a resident. Hesa took another permitted journey to see his sister, returning before the gathering; Ruva had a new basket seam to show the apprentices. Taluma's kinship ties were becoming less dependent on sharing a roof.",
+            "The Seven Seats then asked the younger adults to review the market board. Dava explained the cost of a false double entry, Leni demonstrated how to distinguish a witnessed fact from an inference, and Nara conducted a supervised care session about clean water and keeping tired hands away from unsafe tools. No learner was called a healer, commander or councillor for attending. Esha, Nemi, Corun, Arel, Seli, Vessa and Maro continued holding the seven seats while the next generation learned what those positions would demand."
+          ]
+        },
+        {
+          "heading": "III. The sheltered edge",
+          "paragraphs": [
+            "The twenty-five Northreach offshore sounding marks did not describe a usable road over water. They did, however, suggest that the gravel bar beyond the familiar outer approach could be measured more clearly from a modestly sheltered side. Keshu watched the daylight tides and sent Letha a narrowly favorable report. A Ternhook household separately agreed to one sheltered stopping visit. Only after both permissions were confirmed did Reedwing leave Taluma with Rela as pilot and Sena learning under her supervision; Tidefin remained on ordinary work.",
+            "They were not trying to enter the dangerous rock notch. Letha ordered a turn-back line outside it and required two observations at each tidal stage. At the first new position, the weighted cord hung almost straight. At the second, the line slid toward the boat as a cross-current caught it, so Sena marked the reading as uncertain instead of inventing a depth. The crew added five witnessed outer-water observations, taking the recorded series to thirty. One return bearing along the sheltered edge appeared less exposed to the breakers than their earlier approach, but no one called it safe for a loaded boat in all tides.",
+            "Keshu watched the surface flatten near the notch. The deceptive calm made the current harder, not easier, to judge. Letha ended the survey short of the forbidden opening, made the one permitted Ternhook stop and returned home. There had been no injury, new landfall or claim to a route beyond the rock line. On the hide atlas, Maro copied the five new marks with the witnesses' names. The uncertain sounding kept its warning. The unvisited water stayed blank.",
+            "That evening the young listeners read three entries aloud: a market tally that could not yet prove a profit, a house occupied without a command to marry, and a safer-looking outer approach that still needed more testing. Deri had left the old sleeping room but joined the family at supper. Sena had learned to say what the sounding line could not tell her. When Esha invited the apprentices to disagree with the council's record, they did so. Taluma had advanced, not by filling every empty line, but by learning which lines ought to remain empty."
+          ]
+        }
+      ]
+    },
+    {
       "id": "y18-d329",
       "title": "The Price of a Good Tide",
       "year": 18,
